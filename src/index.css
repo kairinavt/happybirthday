@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF6F0;
+    color: #6D4C41;
+    font-family: 'Nunito', sans-serif;
+    overflow-x: hidden;
+    touch-action: manipulation;
+  }
+
+  h1, h2, h3, .font-handwritten {
+    font-family: 'Caveat', 'Dancing Script', cursive;
+  }
+}
+
+/* Paper Texture Pattern */
+.paper-texture {
+  background-color: #FFFDF9;
+  background-image: radial-gradient(#E8DFD8 0.75px, transparent 0.75px), radial-gradient(#E8DFD8 0.75px, #FFFDF9 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+.paper-card {
+  background-color: #FFFDF9;
+  box-shadow: 0 10px 30px -5px rgba(109, 76, 65, 0.12), 0 0 5px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(245, 235, 224, 0.8);
+}
+
+/* Scrapbook Washi Tape Effect */
+.washi-tape {
+  position: absolute;
+  width: 90px;
+  height: 24px;
+  background-color: rgba(252, 231, 240, 0.85);
+  backdrop-filter: blur(2px);
+  border: 1px dashed rgba(229, 107, 111, 0.3);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  z-index: 10;
+}
+
+.washi-tape-top-left {
+  top: -10px;
+  left: 20px;
+  transform: rotate(-12deg);
+}
+
+.washi-tape-top-right {
+  top: -10px;
+  right: 20px;
+  transform: rotate(8deg);
+}
+
+.washi-tape-center-top {
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+}
+
+/* Polaroid Photo Style */
+.polaroid-frame {
+  background-color: #FFFFFF;
+  padding: 12px 12px 36px 12px;
+  box-shadow: 0 12px 28px rgba(109, 76, 65, 0.15), 0 2px 6px rgba(0, 0, 0, 0.08);
+  border-radius: 2px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.polaroid-frame:hover {
+  transform: scale(1.03) rotate(0deg) !important;
+  box-shadow: 0 16px 36px rgba(109, 76, 65, 0.22);
+}
+
+/* Notebook Lined Paper */
+.notebook-lines {
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 27px,
+    #E8DFD8 28px
+  );
+  line-height: 28px;
+}
+
+/* 3D Book Page Flip Perspective */
+.book-perspective {
+  perspective: 1500px;
+  perspective-origin: 50% 50%;
+}
+
+.book-page-3d {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF6F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #F7C5D9;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E56B6F;
+}
